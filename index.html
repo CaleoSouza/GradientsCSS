@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fundo com Gradients CSS</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            height: 100vh;
+            width: 100vw;
+            background: linear-gradient(180deg, #000346 0%, #FF0000 100%), 
+                        linear-gradient(58.72deg, #0029FF 0%, #AA0014 100%), 
+                        radial-gradient(100% 164.72% at 100% 100%, #FF00A8 0%, #00FF47 100%), 
+                        radial-gradient(100% 148.07% at 0% 0%, #FFF500 0%, #51D500 100%);
+            background-blend-mode: overlay, overlay, difference, normal;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .content {
+            text-align: center;
+            color: white;
+            background: rgba(0, 0, 0, 0.3);
+            padding: 2rem;
+            border-radius: 10px;
+            backdrop-filter: blur(5px);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        p {
+            font-size: 1.2rem;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+        }
+    </style>
+</head>
+<body>
+    <div class="content">
+        <h1>Fundo com Gradients CSS</h1>
+        <p>Este é um exemplo de fundo com múltiplos gradients e blend modes</p>
+    </div>
+</body>
+</html>
